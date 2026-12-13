@@ -34,3 +34,5 @@ elif choice == "netbanking":
     p3 = NetBanking()
     p3.display_message()
     p3.process_payment(1000)
+else:
+    print("Invalid choice,Please select a valid Payment Method")
