@@ -26,11 +26,11 @@ if choice.lower() == "upi":
     p1 = UPI()
     p1.display_message()
     p1.process_payment(1000)
-elif choice == "creditcard":
+elif choice.lower() == "creditcard":
     p2 = CreditCard()
     p2.display_message()
     p2.process_payment(1000)
-elif choice == "netbanking":
+elif choice.lower() == "netbanking":
     p3 = NetBanking()
     p3.display_message()
     p3.process_payment(1000)
